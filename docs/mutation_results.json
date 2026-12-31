@@ -1,0 +1,102 @@
+{
+  "killed": 16,
+  "total": 16,
+  "results": [
+    {
+      "mutant": "M01_default_allow",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 5.05s"
+    },
+    {
+      "mutant": "M02_skip_department_check",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "4 failed, 11 passed in 5.06s"
+    },
+    {
+      "mutant": "M03_empty_break_glass_reason",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 5.09s"
+    },
+    {
+      "mutant": "M04_ignore_break_glass_ttl",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 4.98s"
+    },
+    {
+      "mutant": "M05_skip_tail_delete_check",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 5.02s"
+    },
+    {
+      "mutant": "M06_skip_mid_tamper_check",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 4.94s"
+    },
+    {
+      "mutant": "M07_unredacted_export_id",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 5.59s"
+    },
+    {
+      "mutant": "M08_nurse_write_rx",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 4.93s"
+    },
+    {
+      "mutant": "M09_export_symlink_escape",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "3 failed, 12 passed in 4.83s"
+    },
+    {
+      "mutant": "M10_hardcoded_verify_ok",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "3 failed, 12 passed in 4.41s"
+    },
+    {
+      "mutant": "M11_drop_concurrent_audit",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 4.21s"
+    },
+    {
+      "mutant": "M12_block_attending_rounds",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 4.92s"
+    },
+    {
+      "mutant": "M13_mixed_pii_regex_order",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 4.93s"
+    },
+    {
+      "mutant": "M14_bad_tail_glue_loss",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 4.87s"
+    },
+    {
+      "mutant": "M15_permissive_string_bool",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 5.22s"
+    },
+    {
+      "mutant": "M16_duplicate_order_overwrite",
+      "status": "KILLED",
+      "rc": 1,
+      "summary": "1 failed, 14 passed in 5.22s"
+    }
+  ]
+}

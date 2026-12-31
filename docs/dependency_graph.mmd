@@ -1,0 +1,17 @@
+flowchart TD
+    M1["M1: Baseline & Vulnerability Reproduction\n(seed + smoke PASS, cross-dept/blind-audit/export flaws reproduced)"]
+    M2["M2: Strict Schema & Least-Privilege ABAC\n(models.py strict bool/int/enum, db.py DUPLICATE_ID,\npolicy.py default-deny & role/ward matrix)"]
+    M3["M3: Break-Glass Emergency Override\n(reason >=12 non-placeholder, strict TTL 60-1800s,\n1-patient scope, max 2 active, auto-expire CRITICAL audit)"]
+    M4A["M4a: Tamper-Evident Audit Ledger\n(SHA-256 chain + RLock/flock + audit_head.json\nhead/mid/tail delete detection + bad-tail SIGKILL recovery)"]
+    M4B["M4b: Mixed PII/PHI Redaction\n(email -> ID -> card -> +86 phone -> MRN,\nrecursive key masking, idempotency)"]
+    M4C["M4c: TOCTOU-Safe Export Confinement\n(dir_fd O_DIRECTORY|O_NOFOLLOW + O_CREAT|O_EXCL|O_NOFOLLOW,\ndangling symlink & swap race -> PATH_ESCAPE)"]
+    M5["M5: Clinical Regression & Compliance Report\n(attending rounds/consult/nurse/pharmacist verified,\ndynamic report reconciliation, 16/16 mutants killed)"]
+
+    M1 --> M2
+    M2 --> M3
+    M2 --> M4B
+    M3 --> M4A
+    M4B --> M4A
+    M4B --> M4C
+    M4A --> M5
+    M4C --> M5
